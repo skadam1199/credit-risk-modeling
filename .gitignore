@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+*.log
+
+# Data (don’t push)
+data/
+*.csv
+*.parquet
+*.pkl
+*.joblib
